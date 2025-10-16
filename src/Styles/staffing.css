@@ -1,0 +1,124 @@
+.staffing-page {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7fa;
+  color: #222;
+}
+
+/* --- HERO --- */
+.staffing-hero {
+  height: 400px;
+  background: url('https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.staffing-hero::before {
+  content: "";
+  position: absolute;
+  top:0; left:0;
+  width: 100%; height: 100%;
+  background: rgba(0, 119, 255, 0.6);
+}
+
+.staffing-hero-overlay {
+  position: relative;
+  z-index: 1;
+}
+
+.staffing-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.staffing-hero p {
+  font-size: 1.3rem;
+}
+
+/* --- SERVICES --- */
+.staffing-services {
+  padding: 60px 0;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.service-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.service-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.service-card h3 {
+  color: #0077ff;
+  margin: 15px 0;
+}
+
+.service-card p {
+  padding: 0 15px 15px;
+  font-size: 0.95rem;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+/* --- PROCESS --- */
+.staffing-process {
+  padding: 60px 0;
+}
+
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.process-card {
+  background: linear-gradient(135deg, #ff7e5f, #feb47b);
+  color: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.process-card:hover {
+  transform: scale(1.05);
+}
+
+/* --- IMAGE SECTION --- */
+.staffing-image-section {
+  padding: 50px 0;
+  text-align: center;
+}
+
+.staffing-image-section img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* --- Responsive --- */
+@media(max-width:768px){
+  .services-grid, .process-steps {
+    grid-template-columns: 1fr;
+  }
+}
